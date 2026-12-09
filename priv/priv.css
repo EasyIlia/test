@@ -1,0 +1,243 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4eee6;
+    font-family: Arial, sans-serif;
+    color: #5b4030;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* ВСТУПЛЕНИЕ */
+
+.intro {
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 35px;
+    background-color: #bd9565;
+    border-radius: 12px;
+}
+
+.intro h2 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+/* КАРТОЧКИ ПОВАДОК */
+
+.behaviors {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.main-behavior {
+    display: flex;
+    align-items: stretch;
+    background-color: #5b4030;
+    border-radius: 12px;
+    overflow: hidden;
+    min-height: 280px;
+}
+
+.main-image {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.main-text {
+    padding: 30px;
+    color: #f4eee6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.small-title {
+    color: #bd9565;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.main-text h2 {
+    font-size: 25px;
+    margin: 0 0 15px;
+}
+
+.main-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ЗАКЛЮЧЕНИЕ */
+
+.bottom-info {
+    background-color: #bd9565;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.bottom-info h2 {
+    margin-top: 0;
+}
+
+.bottom-info p {
+    line-height: 1.7;
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+/* КНОПКА НА ГЛАВНУЮ */
+
+.back-home {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.back-home a {
+    display: inline-block;
+    background-color: #80552f;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background-color: #5b4030;
+}
+
+
+/* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ И ТЕЛЕФОНОВ */
+
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .main-behavior {
+        flex-direction: column;
+    }
+
+    .main-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .main-image img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .main-text {
+        padding: 25px;
+    }
+
+    .intro h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .intro {
+        padding: 20px;
+    }
+
+    .intro p {
+        font-size: 15px;
+    }
+
+    .main-text h2 {
+        font-size: 22px;
+    }
+
+    .main-text p {
+        font-size: 15px;
+    }
+
+    .scroll-top {
+        width: 45px;
+        height: 45px;
+        right: 15px;
+        bottom: 15px;
+    }
+}
+
+/* КНОПКА НАВЕРХ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 58px;
+    height: 58px;
+
+    background-color: #5b4030;
+    border: 3px solid #bd9565;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-top img {
+    width: 38px;
+    height: 38px;
+}
+
+.scroll-top:hover {
+    background-color: #80552f;
+}
+
+
+/* КНОПКА НА ТЕЛЕФОНАХ */
+
+@media (max-width: 700px) {
+
+    .scroll-top {
+        right: 18px;
+        bottom: 18px;
+        opacity: 0.5;
+        transition: 0.3s;
+    }
+
+    .scroll-top:hover {
+        opacity: 1;
+    }
+
+}
