@@ -1,0 +1,355 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f4eee6;
+    font-family: Arial, sans-serif;
+    color: #5b4030;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+
+/* ВСТУПЛЕНИЕ */
+
+.intro {
+    background-color: #5b4030;
+    color: #f4eee6;
+    padding: 45px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.intro-label {
+    color: #bd9565;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.intro h2 {
+    font-size: 34px;
+    margin: 0 0 18px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+
+/* СЕТКА ФАКТОВ */
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* КАРТОЧКИ */
+
+.fact-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(91, 64, 48, 0.12);
+}
+
+.fact-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.fact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+
+.fact-content {
+    padding: 25px;
+}
+
+.fact-number {
+    display: inline-block;
+    font-size: 32px;
+    font-weight: bold;
+    color: #bd9565;
+    margin-right: 10px;
+}
+
+.fact-category {
+    font-size: 12px;
+    color: #80552f;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.fact-content h2 {
+    font-size: 23px;
+    margin: 12px 0;
+    color: #5b4030;
+}
+
+.fact-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    color: #6b5748;
+}
+
+
+/* БОЛЬШАЯ ПЕРВАЯ КАРТОЧКА */
+
+.fact-large {
+    grid-column: 1 / 3;
+    display: flex;
+    min-height: 300px;
+}
+
+.fact-large .fact-image {
+    width: 50%;
+    height: auto;
+}
+
+.fact-large .fact-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+}
+
+.fact-large .fact-content h2 {
+    font-size: 29px;
+}
+
+
+/* ШИРОКАЯ КАРТОЧКА */
+
+.fact-wide {
+    grid-column: 1 / 3;
+    display: flex;
+    flex-direction: row-reverse;
+    min-height: 280px;
+}
+
+.fact-wide .fact-image {
+    width: 45%;
+    height: auto;
+}
+
+.fact-wide .fact-content {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+}
+
+
+/* ЗАКЛЮЧЕНИЕ */
+
+.bottom-info {
+    background-color: #bd9565;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.bottom-info h2 {
+    margin-top: 0;
+    font-size: 25px;
+}
+
+.bottom-info p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/* КНОПКА НА ГЛАВНУЮ */
+
+.back-home {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.back-home a {
+    display: inline-block;
+    background-color: #80552f;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background-color: #5b4030;
+}
+
+
+/* КНОПКА НАВЕРХ */
+
+.scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #5b4030;
+    border: 3px solid #bd9565;
+    border-radius: 50%;
+
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.scroll-top img {
+    width: 38px;
+    height: 38px;
+}
+
+.scroll-top:hover {
+    opacity: 1;
+    background-color: #80552f;
+}
+
+
+
+/* ПЛАНШЕТЫ */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .intro {
+        padding: 30px;
+    }
+
+    .intro h2 {
+        font-size: 27px;
+    }
+
+    .fact-large,
+    .fact-wide {
+        flex-direction: column;
+    }
+
+    .fact-large .fact-image,
+    .fact-wide .fact-image {
+        width: 100%;
+        height: 230px;
+    }
+
+    .fact-large .fact-content,
+    .fact-wide .fact-content {
+        width: 100%;
+        padding: 25px;
+    }
+}
+
+
+/* ТЕЛЕФОНЫ */
+
+@media (max-width: 550px) {
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fact-large,
+    .fact-wide {
+        grid-column: auto;
+    }
+
+    .intro {
+        padding: 25px 20px;
+    }
+
+    .intro h2 {
+        font-size: 24px;
+    }
+
+    .intro p {
+        font-size: 15px;
+    }
+
+    .fact-image {
+        height: 210px;
+    }
+
+    .fact-content h2 {
+        font-size: 21px;
+    }
+
+    .fact-content {
+        padding: 20px;
+    }
+
+    .bottom-info {
+        padding: 25px 20px;
+    }
+
+    .scroll-top {
+        width: 50px;
+        height: 50px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .scroll-top img {
+        width: 30px;
+        height: 30px;
+    }
+}
+/* КНОПКА НА ГЛАВНУЮ */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 16px;
+
+    background-color: #5b4030;
+    border: 2px solid #5b4030;
+    color: white;
+
+    text-decoration: none;
+}
+
+.back-link:hover {
+    background-color: white;
+    color: #5b4030;
+}
