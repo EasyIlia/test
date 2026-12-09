@@ -1,0 +1,196 @@
+
+/* СТИЛИ ГЛАВНОЙ СТРАНИЦЫ */
+
+
+/* ВСТУПЛЕНИЕ */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    margin: 50px auto;
+    padding: 0 5%;
+    max-width: 1100px;
+}
+
+.intro-text h2 {
+    color: #5b4030;
+    font-size: 32px;
+}
+
+.intro-text p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* КНОПКА-ССЫЛКА */
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #5b4030;
+    border: 2px solid #5b4030;
+    color: white;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: white;
+    color: #5b4030;
+}
+
+
+/* ГЛАВНАЯ ФОТОГРАФИЯ */
+
+.main-cat {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #ead8c2;
+}
+
+
+/* РАЗДЕЛЫ САЙТА */
+
+.sections {
+    margin: 60px auto;
+    padding: 0 5%;
+    max-width: 1100px;
+}
+
+.sections h2 {
+    color: #5b4030;
+    font-size: 32px;
+    text-align: center;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* КАРТОЧКИ */
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 2px solid #bd9565;
+    background-color: white;
+}
+
+.card h3 {
+    color: #5b4030;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.card a {
+    color: #80552f;
+    font-weight: bold;
+}
+
+.card a:hover {
+    color: #bd9565;
+}
+
+
+/* ИЗМЕНЕНИЯ ДЛЯ УЗКОГО ЭКРАНА */
+
+@media (max-width: 700px) {
+
+    .header {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 30px auto;
+    }
+
+    .intro-text h2 {
+        font-size: 27px;
+    }
+
+    .main-cat {
+        height: auto;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ИКОНКА GITHUB В ШАПКЕ */
+
+.github-icon {
+    width: 40px;
+    height: 40px;
+}
+
+/* КНОПКА НАВЕРХ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 58px;
+    height: 58px;
+
+    background-color: #5b4030;
+    border: 3px solid #bd9565;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-top img {
+    width: 38px;
+    height: 38px;
+}
+
+.scroll-top:hover {
+    background-color: #80552f;
+}
+
+
+/* КНОПКА НА ТЕЛЕФОНАХ */
+
+@media (max-width: 700px) {
+
+    .scroll-top {
+        right: 18px;
+        bottom: 18px;
+        opacity: 0.5;
+        transition: 0.3s;
+    }
+
+    .scroll-top:hover {
+        opacity: 1;
+    }
+
+}
