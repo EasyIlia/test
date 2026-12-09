@@ -1,0 +1,108 @@
+
+body {
+    margin: 0;
+    background-color: #fffefa;
+    color: #2e251f;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ШАПКА */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 130px;
+    padding: 15px 5%;
+
+    background-color: #6B4F3A;
+}
+
+
+/* ЛОГОТИП */
+
+.logo {
+    width: 90px;
+    height: 90px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* НАЗВАНИЕ */
+
+.site-header h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* GITHUB */
+
+.github-link {
+    position: absolute;
+    right: 5%;
+}
+
+.github-link img {
+    width: 45px;
+    height: 45px;
+}
+
+
+/* ПОДВАЛ */
+
+.footer,
+.site-footer {
+    padding: 20px;
+    background-color: #6B4F3A;
+    color: white;
+    text-align: center;
+}
+
+/* Telephone */
+@media (max-width: 700px) {
+
+    .site-header {
+        display: grid;
+        grid-template-columns: 55px minmax(0, 1fr) 40px;
+        align-items: center;
+        gap: 10px;
+        box-sizing: border-box;
+        min-height: 120px;
+        padding: 15px 12px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .site-header h1 {
+        margin: 0;
+        font-size: 22px;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .github-link {
+        position: static;
+        justify-self: end;
+    }
+
+    .github-link img {
+        width: 38px;
+        height: 38px;
+    }
+}
+
